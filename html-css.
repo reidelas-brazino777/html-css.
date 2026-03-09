@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Básica</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; line-height: 1.5; }
+        h1 { color: #333; }
+        .destaque { color: blue; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>Meu Primeiro Site</h1>
+    
+    <p>Este é um parágrafo <span class="destaque">estilizado</span> de forma simples.</p>
+
+    <ul>
+        <li>Café</li>
+        <li>Código</li>
+        <li>Git</li>
+    </ul>
+
+    <a href="https://google.com">Link para o Google</a>
+
+</body>
+</html>
